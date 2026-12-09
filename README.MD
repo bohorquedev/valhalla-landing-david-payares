@@ -15,7 +15,7 @@ Móvil (375 px)
 
 
 Escritorio (1440 px)
-![Vista de escritorio de Valhalla a 1440 px](./assets/img/screen-1440.png.png)
+![Vista de escritorio de Valhalla a 1440 px](./assets/img/screen-1440.png)
 
 
 Validador W3C
