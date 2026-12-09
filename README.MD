@@ -4,7 +4,7 @@ Nombre: David Payares Bohorquez
 Clan	Ubuntu
 Cohorte	8
 Enlaces
-Repositorio: github.com/usuario/repositorio
+Repositorio: https://github.com/bohorquedev/valhalla-landing-david-payares.git
 Sitio publicado: usuario.github.io/repositorio
 Capturas
 Móvil (375 px)
@@ -21,6 +21,7 @@ Escritorio (1440 px)
 Validador W3C
 
 Resultado del validador W3C sin errores
+![Prueba w3c](./assets/img/w3c.png)
 
 Si el validador devuelve advertencias o errores, anótalos aquí y explica por qué los dejaste o cómo los resolverás.
 
