@@ -5,7 +5,7 @@ Clan	Ubuntu
 Cohorte	8
 Enlaces
 Repositorio: https://github.com/bohorquedev/valhalla-landing-david-payares.git
-Sitio publicado: usuario.github.io/repositorio
+Sitio publicado: https://bohorquedev.github.io/valhalla-landing-david-payares/
 Capturas
 Móvil (375 px)
 
